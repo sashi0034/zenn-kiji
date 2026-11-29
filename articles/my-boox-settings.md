@@ -29,40 +29,40 @@ BOOX は UI の日本語翻訳がちょっと微妙なので、各項目を実�
 
 「設定 → システム表示 → ホーム画面のナビゲーションバー」から。「Notes」 はあまり使ってないからいらないかも。
 
-![ホーム画面ナビゲーションバー](Screenshot_20261118-151614.png)
+![ホーム画面ナビゲーションバー](/images/my-boox-settings/home-navigation-bar.png)
 
 
 ## 日付と時間
 
 24時間形式にする。
 
-![日付と時間](Screenshot_20261118-151730.png)
+![日付と時間](/images/my-boox-settings/date-and-time.png)
 
 ## ジェスチャー
 
 ### ボトム
 
-![ボトム](image.png)
+![ボトム](/images/my-boox-settings/bottom-gestures.png)
 
 ### サイド
 
-![サイド](Screenshot_20261118-151921.png)
+![サイド](/images/my-boox-settings/side-gestures.png)
 
 ### その他
 
-![その他](Screenshot_20261118-152030.png)
+![その他](/images/my-boox-settings/other-gestures.png)
 
 ## 電源管理
 
 「シャットダウンするまでの時間」は長めにするといい。BOOX のスリープ状態のバッテリー持ちはかなりいい。
 
-![電源管理](Screenshot_20261118-152415.png)
+![電源管理](/images/my-boox-settings/power-management.png)
 
 ## スマートボタンの設定
 
 「モード1 / 組み合わせ2」という非対称的な翻訳となってしまっている (恐らく「モード1 / モード2」)。このあたりの設定は外部アプリでも変更できるらしく、バイブコーディングで雑に作ったアプリ booxctl (後述) でも変えられるようにした。booxctl はランチャー的なアプリであり、ボタン長押しで起動する。
 
-![スマートボタンの設定](Screenshot_20261118-152614.png)
+![スマートボタンの設定](/images/my-boox-settings/smart-button-settings.png)
 
 # NeoReader (内蔵リーダー) の設定
 
@@ -70,12 +70,12 @@ BOOX は UI の日本語翻訳がちょっと微妙なので、各項目を実�
 設定項目の調整だけでも一苦労なうえに、フォントファイルや辞書ファイル (必要に応じて) を自前で用意する必要があります。
 いろいろ試してみた結果、私は以下のようなスタイルに落ち着きました。
 
-![横書き](Screenshot_20261118-154120.png)
+![横書き](/images/my-boox-settings/neoreader-horizontal-text.png)
 
 縦書きにしたいのは山々ですが、自炊した電子書籍ファイルが横書きになってしまうのはずっと仕方ないと思っていました。
 ところが本記事執筆中、設定項目として縦書きオプションが (恐らくいつの間にか) 追加されていることに気がつきました。
 
-![縦書き](Screenshot_20261118-154851.png)
+![縦書き](/images/my-boox-settings/neoreader-vertical-text.png)
 
 けれども縦書きスタイルのベストな設定は十分に検証できていないので、本記事では使い込んできた横書きスタイルのオプションを掲載します。
 
@@ -83,39 +83,39 @@ BOOX は UI の日本語翻訳がちょっと微妙なので、各項目を実�
 
 NeoReader 内の「設定 → 全体設定」から。
 
-![全体設定](Screenshot_20261118-154151.png)
+![全体設定](/images/my-boox-settings/neoreader-global-settings.png)
 
 ## フローティング一般設定
 
 「設定 → フローティングツールバー設定 → フローティング一般設定」から。
 フローティングツールバーから入れる「ジェスチャー」ではジェスチャー関連の設定ができる。「片手スワイプ」と「ピンチによるズーム」は OFF にした。
 
-![フローティング一般設定](Screenshot_20261118-154257.png)
+![フローティング一般設定](/images/my-boox-settings/neoreader-floating-toolbar-settings.png)
 
 ## 注釈ツールバーと辞書の設定
 
 「設定 → 注釈ツールバーと辞書の設定」から。
 
-![注釈ツールバーと辞書の設定](Screenshot_20261118-154350.png)
+![注釈ツールバーと辞書の設定](/images/my-boox-settings/neoreader-annotation-and-dictionary-settings.png)
 
 ## スタイル
 
 フローティングツールバーから入れる「メニュー」から変更できる。
 「その他の設定」から作った設定をコピーできるのでバックアップも取っておくとよい。
 
-![スタイル](Screenshot_20261118-154513.png)
+![スタイル](/images/my-boox-settings/neoreader-style.png)
 
 ### その他の設定: テキスト
 
-![スタイル (その他の設定)](Screenshot_20261118-154551.png)
+![スタイル (その他の設定)](/images/my-boox-settings/neoreader-style-text.png)
 
 ### その他の設定: スペース
 
-![その他の設定: スペース](Screenshot_20261118-154611.png)
+![その他の設定: スペース](/images/my-boox-settings/neoreader-style-spacing.png)
 
 ### その他の設定: 余白
 
-![その他の設定: 余白](Screenshot_20261118-154621.png)
+![その他の設定: 余白](/images/my-boox-settings/neoreader-style-margins.png)
 
 ### その他の設定: その他
 
@@ -150,7 +150,7 @@ https://stardict.uber.space/
 
 ダウンロードした辞書は BOOX の内蔵ストレージ直下の `dicts` フォルダに入れます。各辞書ごとにフォルダを作ってその中に *.ifo などの辞書ファイルを入れたら使えるようになります。
 
-![alt text](image-3.png)
+![alt text](/images/my-boox-settings/jmdict-dictionary-lookup.png)
 
 これだけだと流石に心許ないので StarDict 形式の日本語版ウィクショナリーを入れます。
 
@@ -158,11 +158,11 @@ https://stardict.uber.space/
 
 https://xxyzz.github.io/wiktionary_stardict/
 
-![alt text](image-5.png)
+![alt text](/images/my-boox-settings/wiktionary-stardict-download.png)
 
 「Choose Wiktionary edition」で「日本語」を選択し、日本語-日本語辞書を入手します。
 
-![alt text](image-6.png)
+![alt text](/images/my-boox-settings/wiktionary-dictionary-lookup.png)
 
 これで国語辞典環境が整いました。
 
@@ -232,7 +232,7 @@ https://github.com/sashi0034/epwing4boox
 
 これでようやく広辞苑が使えるようになりました。
 
-![alt text](image-4.png)
+![alt text](/images/my-boox-settings/kojien-dictionary-lookup.png)
 
 出典：新村出編『広辞苑 第四版』（岩波書店）
 
@@ -246,12 +246,12 @@ https://github.com/sashi0034/epwing4boox
 
 単にお気に入りアプリ、お気に入りサイトに飛べるだけでなく、画面の向き制御やサイドボタン入れ替えといった機能などいろいろ入れています。
 
-![booxctl](Screenshot_20261118-155050.png)
+![booxctl](/images/my-boox-settings/booxctl-launcher.png)
 
 また、内蔵リーダーで選択したテキストを簡単に個人 Slack チャンネルに投稿するアプリも入れてみました。
 内蔵リーダーでは外部アプリの辞書を登録できるので、辞書でなくても「辞書アプリ」としてアプリを登録することによってリーダーと親和性の高いアプリが作れます。
 
-![Easy Post](Screenshot_20261118-155321.png)
+![Easy Post](/images/my-boox-settings/easy-post.png)
 
 # ブラウザ
 
@@ -268,11 +268,11 @@ Reader Mode を使うと Web ページから広告だけでなくヘッダやサ
 例えばカクヨムで Reader Mode を試してみます。
 こちらが元の表示内容です。
 
-![Reader Mode 前](image-1.png)
+![Reader Mode 前](/images/my-boox-settings/einkbro-before-reader-mode.png)
 
 Reader Mode を適用すると、以下のようになります。本文だけが抽出されて自分で設定したスタイルで文章が読めます。
 
-![Reader Mode 後](image-2.png)
+![Reader Mode 後](/images/my-boox-settings/einkbro-after-reader-mode.png)
 
 もちろんオフラインのコンテンツを内蔵リーダーで読むほうが快適なのですが、EinkBro の Reader Mode はそれに匹敵するくらい読書体験がよりよいものとなります。
 
