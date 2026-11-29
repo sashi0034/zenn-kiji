@@ -174,7 +174,7 @@ https://stardict.uber.space/
 
 > 結論から言うと、EPWINGからStarDictへの変換は十分に可能です。しかも、EPWINGは「日本の電子辞書の王道」であるため、**PyGlossary**というツールを活用することで、StarDict形式に変換することができます。
 
-しかし現実の PyGlossary は EPWING は非対応でした。
+しかし当時の PyGlossary は EPWING は非対応でした。
 
 とはいえ PyGlossary は OSS であり、StarDict には対応しているので EPWING 読み込み部分さえ自分で実装してしまえば変換ができそうです。
 
