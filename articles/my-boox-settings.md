@@ -1,10 +1,12 @@
 ---
-title: "BOOX のおすすめ設定"
-emoji: "😺"
+title: "BOOX の読書環境構築"
+emoji: "📚"
 type: "idea" # tech: 技術記事 / idea: アイデア
-topics: []
-published: false
+topics: ["電子書籍"]
+published: true
 ---
+
+[KMC Advent Calendar 2026](https://adventar.org/calendars/13527) 2日目の記事です。昨日の記事は akkey さんの [線形代数Scratchの試み](https://qiita.com/wasabi-eater/items/2bc854b0f8bb69fbffe3) でした。なんかすごそう！
 
 # はじめに
 
