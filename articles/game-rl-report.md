@@ -2,7 +2,7 @@
 title: "C++ 自作ゲームの強化学習 AI を PyTorch で作る"
 emoji: "🤖"
 type: "tech" # tech: 技術記事 / idea: アイデア
-topics: ["cpp", "python", "pytorch"]
+topics: ["cpp", "siv3d", "python", "pytorch", "gamedev"]
 published: true
 ---
 
